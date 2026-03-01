@@ -1,0 +1,109 @@
+body {
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #000000; /* Черный фон как в игре */
+    color: #ffffff;           /* Белый текст */
+    font-family: "Courier New", Courier, monospace; /* Шрифт, похожий на игровой */
+    margin: 0;
+    padding: 20px;
+    text-align: center;       /* Выравнивание всего контента по центру */
+}
+
+/* Настройки шапки и заголовков */
+header {
+    margin-bottom: 40px;
+}
+
+h1 {
+    font-size: 48px;
+    color: #ffff00;           /* Желтый цвет для главного заголовка */
+    text-transform: uppercase;
+}
+
+h2 {
+    color: #ff0000;           /* Красный цвет для названий разделов (Решимость) */
+}
+
+/* Контейнеры и изображения */
+section {
+    max-width: 800px;
+    margin: 0 auto 30px;      /* Центрирование блоков и отступы снизу */
+    padding: 15px;
+    border: 2px solid #ffffff; /* Белая рамка вокруг секций */
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border: 4px solid #ffffff; /* Граница для картинок */
+    margin: 10px 0;
+}
+
+/* Список с маркером-картинкой */
+ul {
+    list-style-image: url('https://icons8.com'); /* Красное сердце вместо точек */
+    display: inline-block;    /* Чтобы список был по центру */
+    text-align: left;
+    padding-left: 40px;
+}
+
+/* Абзац перед подвалом с границами */
+main > section:last-of-type p:last-of-type {
+    border-top: 3px solid #ffffff;    /* Сплошная граница сверху */
+    border-bottom: 3px solid #ffffff; /* Сплошная граница снизу */
+    padding: 15px 0;                  /* Внутренние отступы, чтобы текст не прилипал */
+    margin: 20px 0;
+}
+
+/* Подвал */
+footer {
+    font-size: 14px;
+    color: #aaaaaa;
+    margin-top: 50px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 15px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #ffff00; /* Желтый при наведении, как выбор в меню */
+}
+
+/* 2. Сетка для карточек персонажей */
+#bosses {
+    display: flex;
+    flex-wrap: wrap; /* Чтобы карточки переносились на новую строку */
+    justify-content: center;
+    gap: 20px; /* Отступы между карточками */
+}
+
+/* 3. Оформление карточки (article) */
+article {
+    flex: 1 1 250px; /* Карточки будут тянуться, но не меньше 250px */
+    max-width: 300px;
+    border: 2px solid #ffffff;
+    padding: 15px;
+    background-color: #111; /* Чуть светлее фона для объема */
+}
+
+/* 4. Стили для подзаголовков внутри карточек */
+article h3 {
+    margin-top: 0;
+    border-bottom: 1px gold dotted;
+    padding-bottom: 10px;
+}
+
+/* 5. Эффект при наведении на карточку */
+article:hover {
+    border-color: #ffff00; /* Подсвечиваем желтым при наведении */
+    transform: scale(1.02); /* Легкое увеличение */
+    transition: 0.3s;
+}
+
